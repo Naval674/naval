@@ -1,240 +1,203 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080808">
+<meta name="description" content="NAVJOT TRADER - Stock Market Learning Community">
 <title>NAVJOT TRADER™</title>
-<!-- Meta Pixel Code -->
+
+<!-- META PIXEL: 1183271870845024 -->
 <script>
 !function(f,b,e,v,n,t,s)
 {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
 n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
+if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];
+t=b.createElement(e);t.async=!0;
+t.src=v;
+s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)
+}(window,document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '1182813740994964');
-fbq('track', 'PageView');
+
+fbq('set','autoConfig',false,'1183271870845024');
+fbq('init','1183271870845024');
+fbq('track','PageView');
 </script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1182813740994964&ev=PageView&noscript=1"
-/></noscript>
-<!-- End Meta Pixel Code -->
-<link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;700&display=swap" rel="stylesheet">
+
+<noscript>
+<img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1183271870845024&ev=PageView&noscript=1"
+alt="">
+</noscript>
+<!-- END META PIXEL -->
+
+<link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-body{
-    font-family:'Oxanium',sans-serif;
-    background:url('https://i.ibb.co/7x4vqZqd/image.jpg') no-repeat center center;
-    background-size:cover;
-    min-height:100vh;
-    display:flex;
-    justify-content:center;
-    align-items:center;
-    padding:20px;
-    overflow-x:hidden;
+body {
+    font-family: 'Oxanium', sans-serif;
+    background:
+        linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.65)),
+        url('https://i.ibb.co/7x4vqZqd/image.jpg')
+        no-repeat center center;
+    background-size: cover;
+    background-attachment: fixed;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    overflow-x: hidden;
 }
 
-.glass-box{
-    width:100%;
-    max-width:420px;
-    background:rgba(0,0,0,0.55);
-    backdrop-filter:blur(8px);
-    -webkit-backdrop-filter:blur(8px);
-    padding:35px 30px;
-    border-radius:18px;
-    border:1px solid rgba(255,255,255,0.18);
-    text-align:center;
+.glass-box {
+    width: 100%;
+    max-width: 440px;
+    background: rgba(0,0,0,.65);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    padding: 35px 30px;
+    border-radius: 20px;
+    border: 1px solid rgba(255,255,255,.2);
+    text-align: center;
+    box-shadow: 0 10px 40px rgba(0,0,0,.5);
 }
 
-.logo-img{
-    width:130px;
-    height:130px;
-    border-radius:50%;
-    border:3px solid #ffdb4d;
-    box-shadow:0 0 18px #ffdb4d;
-    object-fit:cover;
-    margin-bottom:18px;
+.logo-img {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    border: 3px solid #ffdb4d;
+    box-shadow: 0 0 20px #ffdb4d;
+    object-fit: cover;
+    margin-bottom: 18px;
 }
 
-.title{
-    font-size:32px;
-    font-weight:700;
-    color:#ffdb4d;
-    text-shadow:0 0 15px #ffdb4d;
-    margin-bottom:8px;
+.title {
+    font-size: 32px;
+    font-weight: 700;
+    color: #ffdb4d;
+    text-shadow: 0 0 15px #ffdb4d;
+    margin-bottom: 8px;
 }
 
-.sub-title{
-    font-size:18px;
-    color:#ffe26f;
-    margin-bottom:25px;
-    text-shadow:0 0 8px black;
+.sub-title {
+    font-size: 18px;
+    color: #ffe26f;
+    margin-bottom: 25px;
+    text-shadow: 0 0 8px black;
 }
 
-.join-btn{
-    display:block;
-    width:100%;
-    padding:16px;
-    background:linear-gradient(90deg,#0088cc,#00a8ff);
-    color:#fff;
-    text-decoration:none;
-    border-radius:12px;
-    font-size:18px;
-    font-weight:700;
-    box-shadow:0 0 12px #00a8ff;
-    margin-bottom:20px;
-    transition:.3s;
-    animation:pulse 1.7s infinite;
+.join-btn {
+    display: block;
+    width: 100%;
+    padding: 16px;
+    background: linear-gradient(90deg,#0088cc,#00a8ff);
+    color: #fff;
+    text-decoration: none;
+    border-radius: 12px;
+    font-size: 18px;
+    font-weight: 700;
+    box-shadow: 0 0 12px #00a8ff;
+    margin-bottom: 20px;
+    transition: .3s;
+    animation: pulse 1.7s infinite;
 }
 
-.join-btn:hover{
-    transform:scale(1.03);
-    box-shadow:0 0 20px #00c2ff;
+.join-btn:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 22px #00c2ff;
 }
 
-@keyframes pulse{
-    0%{transform:scale(1);}
-    50%{transform:scale(.96);}
-    100%{transform:scale(1);}
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(.96); }
+    100% { transform: scale(1); }
 }
 
-.highlight{
-    background:transparent;
-    color:#ffdb4d;
-    padding:8px 14px;
-    border:1px solid #ffdb4d;
-    border-radius:8px;
-    font-size:15px;
-    margin:15px 0;
-    box-shadow:0 0 12px rgba(255,219,77,.4);
+.highlight {
+    color: #ffdb4d;
+    padding: 10px 14px;
+    border: 1px solid #ffdb4d;
+    border-radius: 8px;
+    font-size: 15px;
+    margin: 15px 0;
+    box-shadow: 0 0 12px rgba(255,219,77,.4);
 }
 
-p{
-    color:#fff;
-    text-shadow:0 0 8px black;
-    margin:8px 0;
-    font-size:16px;
+p {
+    color: #fff;
+    text-shadow: 0 0 8px black;
+    margin: 10px 0;
+    font-size: 16px;
 }
 
-footer{
-    font-size:12px;
-    color:#ccc;
-    margin-top:15px;
+footer {
+    font-size: 12px;
+    color: #ccc;
+    margin-top: 18px;
+    line-height: 1.6;
 }
 
-.ad-box{
-    margin-top:18px;
-    background:linear-gradient(135deg,#4f46e5,#9333ea,#ec4899);
-    padding:10px 14px;
-    font-size:13px;
-    color:#fff;
-    border-radius:10px;
-    display:inline-block;
-    box-shadow:0 3px 12px rgba(0,0,0,.25);
-    border:1px solid rgba(255,255,255,.18);
-    animation:glow 2s infinite alternate;
+.ad-box {
+    margin-top: 18px;
+    background: linear-gradient(135deg,#4f46e5,#9333ea,#ec4899);
+    padding: 12px 14px;
+    font-size: 13px;
+    color: #fff;
+    border-radius: 10px;
+    display: inline-block;
+    box-shadow: 0 3px 12px rgba(0,0,0,.25);
+    border: 1px solid rgba(255,255,255,.18);
+    animation: glow 2s infinite alternate;
 }
 
-.ad-box a{
-    color:#6cb6ff;
-    text-decoration:none;
-    font-weight:700;
-    margin:0 4px;
-    border-bottom:1px solid rgba(108,182,255,.6);
+.ad-box a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    margin: 0 4px;
+    border-bottom: 1px solid #fff;
 }
 
-@keyframes glow{
-    from{box-shadow:0 0 8px #9333ea;}
-    to{box-shadow:0 0 14px #ec4899;}
+@keyframes glow {
+    from { box-shadow: 0 0 8px #9333ea; }
+    to { box-shadow: 0 0 16px #ec4899; }
 }
 
-/* Tablet */
-@media (max-width:768px){
-
-    .glass-box{
-        padding:25px 20px;
-    }
-
-    .logo-img{
-        width:110px;
-        height:110px;
-    }
-
-    .title{
-        font-size:28px;
-    }
-
-    .sub-title{
-        font-size:16px;
-    }
+@media(max-width:768px) {
+    .glass-box { padding: 25px 20px; }
+    .logo-img { width: 110px; height: 110px; }
+    .title { font-size: 28px; }
+    .sub-title { font-size: 16px; }
 }
 
-/* Mobile */
-@media (max-width:480px){
-
-    body{
-        padding:12px;
-    }
-
-    .glass-box{
-        padding:20px 15px;
-    }
-
-    .logo-img{
-        width:90px;
-        height:90px;
-    }
-
-    .title{
-        font-size:22px;
-    }
-
-    .sub-title{
-        font-size:14px;
-    }
-
-    .join-btn{
-        font-size:15px;
-        padding:14px;
-    }
-
-    p{
-        font-size:14px;
-    }
-
-    .highlight{
-        font-size:13px;
-    }
+@media(max-width:480px) {
+    body { padding: 12px; background-attachment: scroll; }
+    .glass-box { padding: 22px 15px; }
+    .logo-img { width: 95px; height: 95px; }
+    .title { font-size: 23px; }
+    .sub-title { font-size: 14px; }
+    .join-btn { font-size: 15px; padding: 14px; }
+    p { font-size: 14px; }
+    .highlight { font-size: 13px; }
 }
 
-/* Desktop */
-@media (min-width:1200px){
-
-    .glass-box{
-        max-width:500px;
-        padding:45px;
-    }
-
-    .title{
-        font-size:38px;
-    }
-
-    .sub-title{
-        font-size:20px;
-    }
-
-    .logo-img{
-        width:150px;
-        height:150px;
-    }
+@media(min-width:1200px) {
+    .glass-box { max-width: 500px; padding: 45px; }
+    .title { font-size: 38px; }
+    .sub-title { font-size: 20px; }
+    .logo-img { width: 150px; height: 150px; }
 }
 </style>
 </head>
@@ -243,7 +206,11 @@ footer{
 
 <div class="glass-box">
 
-    <img src="https://i.ibb.co/Q7Pyqzcz/cropped-circle-image-19.png" alt="Logo" class="logo-img">
+    <img
+        src="https://i.ibb.co/Q7Pyqzcz/cropped-circle-image-19.png"
+        alt="NAVJOT TRADER Logo"
+        class="logo-img"
+    >
 
     <div class="title">NAVJOT TRADER™</div>
 
@@ -251,7 +218,14 @@ footer{
         📊 Stock Market Learning Community
     </div>
 
-    <a href="https://t.me/+Mgb8TQ13gaBlNzE1" class="join-btn" target="_blank">
+    <!-- MAIN TELEGRAM JOIN BUTTON -->
+    <a
+        href="https://t.me/MunaaMunaaftradeftrade_bot"
+        class="join-btn"
+        id="telegramBtn"
+        target="_blank"
+        rel="noopener noreferrer"
+    >
         🚀 Join Our Telegram Group
     </a>
 
@@ -269,96 +243,182 @@ footer{
 
     <div class="ad-box">
         🔥 Ads by
-        <a href="https://telegram.me/+3XoqJNLxYHswNTc1" target="_blank">
+        <a
+            href="https://telegram.me/+3XoqJNLxYHswNTc1"
+            target="_blank"
+            rel="noopener noreferrer"
+        >
             ADSBUILD AGENCY
         </a>
         • Instant Growth 🚀
     </div>
 
-    <!-- Meta Pixel 1183271870845024 — put this part in the page HEAD (as high as possible), use it instead of any other Pixel code for this ID, and leave the page builder's own Facebook Pixel setting empty. The autoConfig line stops SubscribedButtonClick. -->
-<script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('set', 'autoConfig', false, '1183271870845024'); // no automatic button-click events
-fbq('init', '1183271870845024');
-fbq('track', 'PageView');
-</script>
+</div>
 
-<!-- Join button (or give your own button id="telegramBtn") -->
-<a href="https://t.me/MunaaMunaaftradeftrade_bot" id="telegramBtn">Join Telegram Channel</a>
+<!-- ==================================
+     CROCX TRACKING SYSTEM
+     ================================== -->
 
 <script>
-// CROCX TRACKING — do not remove or modify
-var CROCX_BASE      = "https://crocxmedia.com"; // tracker address, no trailing slash
-var CLIENT_CODE     = "navjot";                    // this client's code
-var BOT_LINK        = "https://t.me/MunaaMunaaftradeftrade_bot"; // your Telegram bot
-
 (function () {
-  var AND    = String.fromCharCode(38); // the and-sign, written this way so page builders can't remove it
-  var params = new URLSearchParams(window.location.search);
-  var fbclid = params.has('fbclid') ? params.get('fbclid') : '';
-  var cmp    = params.has('cmp') ? params.get('cmp') : '';
-  var page   = location.origin + location.pathname; // this landing page — Meta gets it as the event URL
 
-  if (fbclid) {
-    document.cookie = "fbclid_" + CLIENT_CODE + "=" + fbclid + ";path=/;max-age=86400";
-  }
+    "use strict";
 
-  var img = new Image();
-  img.src = CROCX_BASE + "/track_view.php?client=" + encodeURIComponent(CLIENT_CODE)
-            + AND + "cmp=" + encodeURIComponent(cmp)
-            + AND + "fbclid=" + encodeURIComponent(fbclid)
-            + AND + "src=" + encodeURIComponent(page);
+    var CROCX_BASE = "https://crocxmedia.com";
+    var CLIENT_CODE = "navjot";
+    var BOT_LINK = "https://t.me/MunaaMunaaftradeftrade_bot";
 
-  // Meta browser IDs (_fbp, _fbc) — read at the moment of the click, after the Pixel has set them
-  function getCookie(name) {
-    var all = document.cookie.split('; ');
-    for (var i = 0; i !== all.length; i++) {
-      var kv = all[i].split('=');
-      if (kv[0] === name) return kv.slice(1).join('=');
+    var AND = String.fromCharCode(38);
+
+    var params = new URLSearchParams(window.location.search);
+
+    var fbclid = params.get("fbclid") || "";
+    var cmp = params.get("cmp") || "";
+
+    var page = location.origin + location.pathname;
+
+    // Save Facebook Click ID
+    if (fbclid) {
+        document.cookie =
+            "fbclid_" + CLIENT_CODE + "=" +
+            encodeURIComponent(fbclid) +
+            ";path=/;max-age=86400;SameSite=Lax" +
+            (location.protocol === "https:" ? ";Secure" : "");
     }
-    return '';
-  }
 
-  // This visitor's join code — the button opens your bot with it: t.me/yourbot?start=CODE
-  var JOIN_CODE = '';
-  for (var c = 0; c !== 16; c++) JOIN_CODE += '0123456789abcdef'.charAt(Math.floor(Math.random() * 16));
+    // CROCX PAGE VIEW TRACKING
+    var viewUrl =
+        CROCX_BASE +
+        "/track_view.php?client=" +
+        encodeURIComponent(CLIENT_CODE) +
+        AND + "cmp=" + encodeURIComponent(cmp) +
+        AND + "fbclid=" + encodeURIComponent(fbclid) +
+        AND + "src=" + encodeURIComponent(page);
 
-  function joinUrl() {
-    var url = CROCX_BASE + "/join.php?client=" + encodeURIComponent(CLIENT_CODE);
-    url += AND + "code=" + JOIN_CODE;
-    if (cmp) url += AND + "cmp=" + encodeURIComponent(cmp);
-    if (fbclid) url += AND + "fbclid=" + encodeURIComponent(fbclid);
-    var fbp = getCookie('_fbp'), fbc = getCookie('_fbc');
-    if (fbp) url += AND + "fbp=" + encodeURIComponent(fbp);
-    if (fbc) url += AND + "fbc=" + encodeURIComponent(fbc);
-    url += AND + "src=" + encodeURIComponent(page);
-    return url;
-  }
+    var viewImg = new Image();
+    viewImg.src = viewUrl;
 
-  // Join buttons: id="telegramBtn", or any link to #tg-join or to this dashboard's join.php
-  var SEL = '#telegramBtn, a[href="#tg-join"], a[href*="/join.php?client="], [data-crocx]';
-  var btns = document.querySelectorAll(SEL);
-  // The buttons go straight to Telegram; the click is recorded in the background
-  for (var b = 0; b !== btns.length; b++) { btns[b].setAttribute("href", BOT_LINK + "?start=" + JOIN_CODE); btns[b].setAttribute("data-crocx", "1"); }
+    // Read browser cookies
+    function getCookie(name) {
 
-  // On the Join click (only if the click really goes ahead)
-  document.addEventListener("click", function (e) {
-    if (e.defaultPrevented) return;
-    var t = e.target.closest ? e.target.closest(SEL) : null;
-    if (!t) return;
-    var report = joinUrl() + AND + "beacon=1";
-    if (navigator.sendBeacon) { navigator.sendBeacon(report); } else { new Image().src = report; }
-  });
+        var all = document.cookie.split("; ");
+
+        for (var i = 0; i < all.length; i++) {
+
+            var kv = all[i].split("=");
+
+            if (kv[0] === name) {
+                return kv.slice(1).join("=");
+            }
+        }
+
+        return "";
+    }
+
+    // Generate unique 16-character JOIN CODE
+    function generateJoinCode() {
+
+        var chars = "0123456789abcdef";
+        var code = "";
+
+        if (window.crypto && window.crypto.getRandomValues) {
+
+            var bytes = new Uint8Array(16);
+            window.crypto.getRandomValues(bytes);
+
+            for (var i = 0; i < bytes.length; i++) {
+                code += chars.charAt(bytes[i] % 16);
+            }
+
+        } else {
+
+            for (var i = 0; i < 16; i++) {
+                code += chars.charAt(
+                    Math.floor(Math.random() * 16)
+                );
+            }
+        }
+
+        return code;
+    }
+
+    var JOIN_CODE = generateJoinCode();
+
+    // CROCX JOIN TRACKING URL
+    function joinUrl() {
+
+        var url =
+            CROCX_BASE +
+            "/join.php?client=" +
+            encodeURIComponent(CLIENT_CODE);
+
+        url += AND + "code=" + encodeURIComponent(JOIN_CODE);
+
+        if (cmp) {
+            url += AND + "cmp=" + encodeURIComponent(cmp);
+        }
+
+        if (fbclid) {
+            url += AND + "fbclid=" + encodeURIComponent(fbclid);
+        }
+
+        var fbp = getCookie("_fbp");
+        var fbc = getCookie("_fbc");
+
+        if (fbp) {
+            url += AND + "fbp=" + encodeURIComponent(fbp);
+        }
+
+        if (fbc) {
+            url += AND + "fbc=" + encodeURIComponent(fbc);
+        }
+
+        url += AND + "src=" + encodeURIComponent(page);
+
+        return url;
+    }
+
+    // MAIN TELEGRAM BUTTON
+    var button = document.getElementById("telegramBtn");
+
+    if (button) {
+
+        button.href =
+            BOT_LINK + "?start=" +
+            encodeURIComponent(JOIN_CODE);
+
+        button.setAttribute("data-crocx", "1");
+
+        // Background click tracking
+        button.addEventListener("click", function () {
+
+            var report = joinUrl() + AND + "beacon=1";
+
+            try {
+
+                if (navigator.sendBeacon) {
+
+                    navigator.sendBeacon(report);
+
+                } else {
+
+                    var clickImg = new Image();
+                    clickImg.src = report;
+                }
+
+            } catch (error) {
+
+                // Tracking errors should not block Telegram navigation
+                var fallbackImg = new Image();
+                fallbackImg.src = report;
+            }
+
+        }, {capture: true});
+
+    }
+
 })();
 </script>
-</div>
 
 </body>
 </html>
