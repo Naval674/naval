@@ -275,7 +275,89 @@ footer{
         • Instant Growth 🚀
     </div>
 
-    
+    <!-- Meta Pixel 1183271870845024 — put this part in the page HEAD (as high as possible), use it instead of any other Pixel code for this ID, and leave the page builder's own Facebook Pixel setting empty. The autoConfig line stops SubscribedButtonClick. -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('set', 'autoConfig', false, '1183271870845024'); // no automatic button-click events
+fbq('init', '1183271870845024');
+fbq('track', 'PageView');
+</script>
+
+<!-- Join button (or give your own button id="telegramBtn") -->
+<a href="https://t.me/MunaaMunaaftradeftrade_bot" id="telegramBtn">Join Telegram Channel</a>
+
+<script>
+// CROCX TRACKING — do not remove or modify
+var CROCX_BASE      = "https://crocxmedia.com"; // tracker address, no trailing slash
+var CLIENT_CODE     = "navjot";                    // this client's code
+var BOT_LINK        = "https://t.me/MunaaMunaaftradeftrade_bot"; // your Telegram bot
+
+(function () {
+  var AND    = String.fromCharCode(38); // the and-sign, written this way so page builders can't remove it
+  var params = new URLSearchParams(window.location.search);
+  var fbclid = params.has('fbclid') ? params.get('fbclid') : '';
+  var cmp    = params.has('cmp') ? params.get('cmp') : '';
+  var page   = location.origin + location.pathname; // this landing page — Meta gets it as the event URL
+
+  if (fbclid) {
+    document.cookie = "fbclid_" + CLIENT_CODE + "=" + fbclid + ";path=/;max-age=86400";
+  }
+
+  var img = new Image();
+  img.src = CROCX_BASE + "/track_view.php?client=" + encodeURIComponent(CLIENT_CODE)
+            + AND + "cmp=" + encodeURIComponent(cmp)
+            + AND + "fbclid=" + encodeURIComponent(fbclid)
+            + AND + "src=" + encodeURIComponent(page);
+
+  // Meta browser IDs (_fbp, _fbc) — read at the moment of the click, after the Pixel has set them
+  function getCookie(name) {
+    var all = document.cookie.split('; ');
+    for (var i = 0; i !== all.length; i++) {
+      var kv = all[i].split('=');
+      if (kv[0] === name) return kv.slice(1).join('=');
+    }
+    return '';
+  }
+
+  // This visitor's join code — the button opens your bot with it: t.me/yourbot?start=CODE
+  var JOIN_CODE = '';
+  for (var c = 0; c !== 16; c++) JOIN_CODE += '0123456789abcdef'.charAt(Math.floor(Math.random() * 16));
+
+  function joinUrl() {
+    var url = CROCX_BASE + "/join.php?client=" + encodeURIComponent(CLIENT_CODE);
+    url += AND + "code=" + JOIN_CODE;
+    if (cmp) url += AND + "cmp=" + encodeURIComponent(cmp);
+    if (fbclid) url += AND + "fbclid=" + encodeURIComponent(fbclid);
+    var fbp = getCookie('_fbp'), fbc = getCookie('_fbc');
+    if (fbp) url += AND + "fbp=" + encodeURIComponent(fbp);
+    if (fbc) url += AND + "fbc=" + encodeURIComponent(fbc);
+    url += AND + "src=" + encodeURIComponent(page);
+    return url;
+  }
+
+  // Join buttons: id="telegramBtn", or any link to #tg-join or to this dashboard's join.php
+  var SEL = '#telegramBtn, a[href="#tg-join"], a[href*="/join.php?client="], [data-crocx]';
+  var btns = document.querySelectorAll(SEL);
+  // The buttons go straight to Telegram; the click is recorded in the background
+  for (var b = 0; b !== btns.length; b++) { btns[b].setAttribute("href", BOT_LINK + "?start=" + JOIN_CODE); btns[b].setAttribute("data-crocx", "1"); }
+
+  // On the Join click (only if the click really goes ahead)
+  document.addEventListener("click", function (e) {
+    if (e.defaultPrevented) return;
+    var t = e.target.closest ? e.target.closest(SEL) : null;
+    if (!t) return;
+    var report = joinUrl() + AND + "beacon=1";
+    if (navigator.sendBeacon) { navigator.sendBeacon(report); } else { new Image().src = report; }
+  });
+})();
+</script>
 </div>
 
 </body>
